@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pathum Vidanapathirana | Portfolio</title>
+    <meta name="description" content="Applied Sciences Graduate, Project Coordinator & Analyst. Bridging Analytical Rigor with Operational Excellence.">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Tailwind CSS v4 CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="font-sans antialiased bg-white text-[#0B1120] min-h-full flex flex-col">
+
+    <!-- 1. Navbar -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-[#E2E5EB]">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="h-16 flex items-center justify-between">
+                <!-- Left: Logo + Name -->
+                <div class="flex items-center gap-3">
+                    <div class="w-10 h-10 bg-[#0B1120] rounded flex items-center justify-center">
+                        <span class="text-white font-bold text-sm">PV</span>
+                    </div>
+                    <span class="font-bold text-[#0B1120] text-lg hidden sm:inline">
+                        Pathum Vidanapathirana
+                    </span>
+                </div>
+
+                <!-- Center: Desktop Nav Links -->
+                <div class="hidden lg:flex items-center gap-6">
+                    <a href="#about" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm transition-colors">About</a>
+                    <a href="#experience" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm transition-colors">Experience & Projects</a>
+                    <a href="#education" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm transition-colors">Education</a>
+                    <a href="#skills" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm transition-colors">Skills</a>
+                    <a href="#contact" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm transition-colors">Contact</a>
+                </div>
+
+                <!-- Right: Download CV + Mobile Toggle -->
+                <div class="flex items-center gap-4">
+                    <a href="cv.pdf" download class="hidden sm:inline-flex items-center gap-2 bg-[#0B1120] text-white border border-[#C9A84C] px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#0B1120]/90 transition-colors">
+                        <i data-lucide="download" class="w-4 h-4"></i>
+                        Download CV
+                    </a>
+                    <button id="mobile-menu-btn" class="lg:hidden p-2 text-[#0B1120] hover:bg-[#F8F9FB] rounded-lg transition-colors" aria-label="Toggle menu">
+                        <i id="menu-icon" data-lucide="menu" class="w-5 h-5"></i>
+                        <i id="close-icon" data-lucide="x" class="w-5 h-5 hidden"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden border-t border-[#E2E5EB] bg-white">
+            <div class="max-w-7xl mx-auto px-6 py-4 flex flex-col gap-3">
+                <a href="#about" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm py-2 transition-colors">About</a>
+                <a href="#experience" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm py-2 transition-colors">Experience & Projects</a>
+                <a href="#education" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm py-2 transition-colors">Education</a>
+                <a href="#skills" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm py-2 transition-colors">Skills</a>
+                <a href="#contact" class="text-[#64708A] hover:text-[#0B1120] font-medium text-sm py-2 transition-colors">Contact</a>
+                <a href="cv.pdf" download class="sm:hidden inline-flex items-center justify-center gap-2 bg-[#0B1120] text-white border border-[#C9A84C] px-4 py-2 rounded-lg text-sm font-medium hover:bg-[#0B1120]/90 transition-colors mt-2">
+                    <i data-lucide="download" class="w-4 h-4"></i>
+                    Download CV
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="flex-grow">
+        <!-- 2. Hero Section -->
+        <section id="hero" class="bg-white py-20">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col lg:flex-row items-center gap-12">
+                    <!-- Left Column -->
+                    <div class="lg:w-1/2">
+                        <div class="inline-flex items-center gap-2 rounded-full px-4 py-1.5 border border-[#C9A84C]/30 bg-[#C9A84C]/5">
+                            <i data-lucide="sparkles" class="w-4 h-4 text-[#C9A84C]"></i>
+                            <span class="text-[#0B1120] text-sm font-medium">
+                                Applied Sciences Graduate &amp; Project Coordinator
+                            </span>
+                        </div>
+
+                        <h1 class="text-5xl lg:text-6xl font-bold text-[#0B1120] leading-tight tracking-tight mt-6">
+                            Hi, I'm
+                            <br>
+                            Pathum
+                            <br>
+                            Vidanapathirana
+                        </h1>
+
+                        <p class="text-xl lg:text-2xl text-[#64708A] mt-4">
+                            Bridging <em class="text-[#0B1120] not-italic font-medium italic">Analytical Rigor</em> with
+                            <br>
+                            Operational Excellence
+                        </p>
+
+                        <p class="text-[#64708A] mt-6 leading-relaxed max-w-lg">
+                            Detail-oriented professional with a strong foundation in statistical analysis and project coordination. Skilled at leading cross-functional teams, optimizing workflows, and conducting data-driven research.
+                        </p>
+
+                        <div class="flex flex-wrap items-center gap-4 mt-8">
+                            <a href="#contact" class="inline-flex items-center gap-2 bg-[#0B1120] text-white px-8 py-3.5 rounded-lg font-semibold hover:bg-[#0B1120]/90 transition-all">
+                                Let's Connect
+                                <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                            </a>
+                            <a href="cv.pdf" class="inline-flex items-center gap-2 bg-white text-[#0B1120] border-2 border-[#C9A84C] px-8 py-3.5 rounded-lg font-semibold hover:bg-[#C9A84C]/5 transition-all">
+                                Download Full CV
+                                <i data-lucide="download" class="w-4 h-4"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="lg:w-1/2 w-full relative mt-12 lg:mt-0">
+                        <div class="rounded-2xl bg-gradient-to-br from-[#0B1120] to-[#1A2540] aspect-[4/5] relative overflow-hidden flex items-center justify-center">
+                            <img src="WhatsApp Image 2026-06-08 at 13.58.21 (1).jpeg" alt="Pathum Vidanapathirana" class="w-full h-full object-cover">
+                        </div>
+
+                        <!-- Floating Card - Top Right -->
+                        <div class="animate-float absolute top-6 -right-4 lg:right-2 bg-white shadow-lg rounded-xl p-4 flex items-center gap-3">
+                            <i data-lucide="award" class="text-[#C9A84C] w-5 h-5 flex-shrink-0"></i>
+                            <div class="flex flex-col">
+                                <span class="text-xs text-[#C9A84C] font-bold tracking-wider">DEGREE</span>
+                                <span class="text-sm font-semibold text-[#0B1120]">Bsc Applied sciences</span>
+                                <span class="text-sm font-semibold text-[#0B1120]">(Physical sciences)</span>
+                            </div>
+                        </div>
+
+                        <!-- Floating Card - Bottom Left -->
+                        <div class="animate-float-delayed absolute bottom-8 -left-4 lg:left-2 bg-white shadow-lg rounded-xl p-4 flex items-center gap-3">
+                            <i data-lucide="map-pin" class="text-[#C9A84C] w-5 h-5 flex-shrink-0"></i>
+                            <div class="flex flex-col">
+                                <span class="text-xs text-[#C9A84C] font-bold tracking-wider">LOCATION</span>
+                                <span class="text-sm font-semibold text-[#0B1120]">Matara, Sri Lanka</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. Executive Summary -->
+        <section id="about" class="bg-[#0B1120] text-white py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="lg:flex lg:gap-16">
+                    <!-- Left Column -->
+                    <div class="lg:w-2/5">
+                        <p class="text-xs font-bold tracking-[0.2em] text-[#C9A84C] uppercase mb-4">
+                            EXECUTIVE SUMMARY
+                        </p>
+                        <h2 class="text-3xl lg:text-4xl font-bold text-white leading-tight">
+                            Who Is Pathum Vidanapathirana?
+                        </h2>
+                        <div class="w-16 h-1 bg-[#C9A84C] mt-4 rounded-full"></div>
+                    </div>
+
+                    <!-- Right Column -->
+                    <div class="lg:w-3/5 mt-8 lg:mt-0">
+                        <p class="text-white/80 leading-relaxed text-lg">
+                            I am a dedicated, performance-driven professional combining practical experience in project coordination with a solid academic foundation in applied sciences (physical sciences).
+                        </p>
+                        <p class="mt-4 text-white/60 leading-relaxed">
+                            Currently pursuing my degree, I bring systematic analytical capabilities to practical operations. Whether coordinating team deliverables, managing databases, or conducting time-series data analysis, I thrive on bringing structure and accuracy to every project.
+                        </p>
+
+                        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <!-- Card 1 -->
+                            <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                                <i data-lucide="check-circle" class="text-[#C9A84C] w-6 h-6 mb-3"></i>
+                                <h3 class="font-semibold text-white text-lg mb-2">Project Coordination</h3>
+                                <p class="text-white/50 text-sm leading-relaxed">
+                                    Expertise in sprint planning, task distribution, and cross-functional leadership.
+                                </p>
+                            </div>
+
+                            <!-- Card 2 -->
+                            <div class="bg-white/5 border border-white/10 rounded-xl p-6">
+                                <i data-lucide="check-circle" class="text-[#C9A84C] w-6 h-6 mb-3"></i>
+                                <h3 class="font-semibold text-white text-lg mb-2">Data Analysis</h3>
+                                <p class="text-white/50 text-sm leading-relaxed">
+                                    Experienced in statistical modeling, anomaly detection, and actionable reporting.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. Experience -->
+        <section id="experience" class="bg-white py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <!-- Header -->
+                <div class="text-center mb-12">
+                    <p class="text-xs font-bold tracking-[0.2em] text-[#C9A84C] uppercase mb-3">
+                        MY TRACKS
+                    </p>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-[#0B1120]">
+                        Professional Experience &amp; Projects
+                    </h2>
+                    <p class="text-[#64708A] mt-3 max-w-2xl mx-auto">
+                        Explore my record of project coordination and analytical studies using the toggle below.
+                    </p>
+                </div>
+
+                <!-- Toggle -->
+                <div class="flex justify-center mt-8 mb-12">
+                    <div class="bg-[#F8F9FB] rounded-full p-1.5 inline-flex gap-1">
+                        <button id="tab-project" class="px-6 py-2.5 rounded-full transition-all bg-white text-[#0B1120] font-semibold shadow-sm">
+                            Project Operations
+                        </button>
+                        <button id="tab-data" class="px-6 py-2.5 rounded-full transition-all text-[#64708A] hover:text-[#0B1120]">
+                            Data &amp; Research
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Experience Cards -->
+                <div class="max-w-3xl mx-auto space-y-8">
+                    <!-- Project Tab Content -->
+                    <div id="content-project" class="space-y-8">
+                        <!-- Role 1 -->
+                        <div class="bg-white border border-[#E2E5EB] rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
+                            <div class="flex items-start gap-4 flex-col sm:flex-row sm:items-center mb-4">
+                                <span class="bg-[#C9A84C]/10 text-[#C9A84C] text-xs font-bold px-3 py-1 rounded-full flex-shrink-0">
+                                    2025 - 2026
+                                </span>
+                                <h3 class="text-xl font-bold text-[#0B1120]">
+                                    Project Lead | RouteMaster Initiative
+                                </h3>
+                            </div>
+                            <ul class="space-y-3 mt-6">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="text-[#C9A84C] w-4 h-4 mt-1 flex-shrink-0"></i>
+                                    <span class="text-[#64708A]">Led a cross-functional team through project sprint planning and execution.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="text-[#C9A84C] w-4 h-4 mt-1 flex-shrink-0"></i>
+                                    <span class="text-[#64708A]">Managed task distribution and facilitated communication across departments to meet strict deadlines.</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <!-- Role 3 -->
+                        <div class="bg-white border border-[#E2E5EB] rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
+                            <div class="flex items-start gap-4 flex-col sm:flex-row sm:items-center mb-4">
+                                <span class="bg-[#C9A84C]/10 text-[#C9A84C] text-xs font-bold px-3 py-1 rounded-full flex-shrink-0">
+                                    2025
+                                </span>
+                                <h3 class="text-xl font-bold text-[#0B1120]">
+                                    Database &amp; Operations Coordinator | Technical Team
+                                </h3>
+                            </div>
+                            <ul class="space-y-3 mt-6">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="text-[#C9A84C] w-4 h-4 mt-1 flex-shrink-0"></i>
+                                    <span class="text-[#64708A]">Oversaw data coordination and workflow optimization for team deliverables.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="text-[#C9A84C] w-4 h-4 mt-1 flex-shrink-0"></i>
+                                    <span class="text-[#64708A]">Authored comprehensive documentation to ensure transparent knowledge transfer across the group.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Data Tab Content -->
+                    <div id="content-data" class="hidden space-y-8">
+                        <!-- Role 2 -->
+                        <div class="bg-white border border-[#E2E5EB] rounded-2xl p-8 hover:shadow-lg transition-all duration-300">
+                            <div class="flex items-start gap-4 flex-col sm:flex-row sm:items-center mb-4">
+                                <span class="bg-[#C9A84C]/10 text-[#C9A84C] text-xs font-bold px-3 py-1 rounded-full flex-shrink-0">
+                                    2025 - 2026
+                                </span>
+                                <h3 class="text-xl font-bold text-[#0B1120]">
+                                    Data Analyst &amp; Researcher | Academic Projects
+                                </h3>
+                            </div>
+                            <ul class="space-y-3 mt-6">
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="text-[#C9A84C] w-4 h-4 mt-1 flex-shrink-0"></i>
+                                    <span class="text-[#64708A]">Analyzed complex datasets to identify trends and anomalies.</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <i data-lucide="check-circle" class="text-[#C9A84C] w-4 h-4 mt-1 flex-shrink-0"></i>
+                                    <span class="text-[#64708A]">Synthesized raw data into clear, actionable reports and collaborated with peers to maximize analytical accuracy.</span>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Education -->
+        <section id="education" class="bg-white py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <!-- Header -->
+                <div class="text-center mb-16">
+                    <p class="text-xs font-bold tracking-[0.2em] text-[#C9A84C] uppercase mb-3">
+                        ACADEMIC PATHWAY
+                    </p>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-[#0B1120]">
+                        Education &amp; Certifications
+                    </h2>
+                </div>
+
+                <!-- Timeline Layout -->
+                <div class="relative max-w-4xl mx-auto">
+                    <!-- Central Line -->
+                    <div class="hidden md:block absolute left-1/2 top-0 bottom-0 w-px border-l-2 border-dashed border-[#E2E5EB] -translate-x-1/2"></div>
+
+                    <div class="space-y-12 relative">
+                        <!-- Node 1 -->
+                        <div class="md:flex md:items-start md:justify-between w-full">
+                            <!-- Content (Left aligned on desktop) -->
+                            <div class="md:w-1/2 md:text-right md:pr-12 pl-6 md:pl-0 border-l-2 md:border-l-0 border-dashed border-[#E2E5EB] relative">
+                                <!-- Gold dot for mobile (left border) -->
+                                <div class="md:hidden absolute -left-[9px] top-4 w-4 h-4 bg-[#C9A84C] rounded-full border-4 border-white shadow-md"></div>
+                                
+                                <div class="bg-white border border-[#E2E5EB] rounded-2xl p-6 shadow-sm text-left inline-block w-full">
+                                    <span class="text-xs font-bold text-[#C9A84C] bg-[#C9A84C]/10 px-3 py-1 rounded-full inline-block mb-3">
+                                        Expected Graduation: December 2026
+                                    </span>
+                                    <h3 class="text-lg font-bold text-[#0B1120]">
+                                        Bachelor of Science (Physical Sciences)
+                                    </h3>
+                                    <p class="text-[#64708A] text-sm mt-1">
+                                        Rajarata University of Sri Lanka, Faculty of Applied Sciences (20/21 Batch)
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Gold dot for desktop (center line) -->
+                            <div class="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-[#C9A84C] rounded-full border-4 border-white shadow-md mt-6"></div>
+                            
+                            <!-- Empty space for right side -->
+                            <div class="hidden md:block md:w-1/2"></div>
+                        </div>
+
+                        <!-- Node 2 -->
+                        <div class="md:flex md:items-start md:justify-between w-full">
+                            <!-- Empty space for left side -->
+                            <div class="hidden md:block md:w-1/2"></div>
+
+                            <!-- Gold dot for desktop (center line) -->
+                            <div class="hidden md:block absolute left-1/2 -translate-x-1/2 w-4 h-4 bg-[#C9A84C] rounded-full border-4 border-white shadow-md mt-6"></div>
+
+                            <!-- Content (Right aligned on desktop) -->
+                            <div class="md:w-1/2 md:pl-12 pl-6 md:pl-12 border-l-2 md:border-l-0 border-dashed border-[#E2E5EB] relative">
+                                <!-- Gold dot for mobile (left border) -->
+                                <div class="md:hidden absolute -left-[9px] top-4 w-4 h-4 bg-[#C9A84C] rounded-full border-4 border-white shadow-md"></div>
+
+                                <div class="bg-white border border-[#E2E5EB] rounded-2xl p-6 shadow-sm text-left inline-block w-full">
+                                    <span class="text-xs font-bold text-[#C9A84C] bg-[#C9A84C]/10 px-3 py-1 rounded-full inline-block mb-3">
+                                        2011 - 2020
+                                    </span>
+                                    <h3 class="text-lg font-bold text-[#0B1120]">
+                                        Rahula College Matara
+                                    </h3>
+                                    <div class="text-[#64708A] text-sm mt-2 space-y-1">
+                                        <p>G.C.E. Advanced Level (2020): BCC</p>
+                                        <p>G.C.E. Ordinary Level (2016): 9As, 1B</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Skills -->
+        <section id="skills" class="bg-[#F8F9FB] py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <!-- Header -->
+                <div class="text-center mb-12">
+                    <p class="text-xs font-bold tracking-[0.2em] text-[#C9A84C] uppercase mb-3">
+                        CAPABILITIES
+                    </p>
+                    <h2 class="text-3xl lg:text-4xl font-bold text-[#0B1120]">
+                        Skills &amp; Core Competencies
+                    </h2>
+                </div>
+
+                <!-- Controls Row -->
+                <div class="flex flex-col md:flex-row items-center justify-between gap-4 mb-10">
+                    <!-- Filters -->
+                    <div class="flex flex-wrap gap-2 justify-center">
+                        <button class="filter-btn px-4 py-2 rounded-lg text-sm transition-colors bg-[#0B1120] text-white font-medium" data-filter="All Skills">All Skills</button>
+                        <button class="filter-btn px-4 py-2 rounded-lg text-sm transition-colors bg-white border border-[#E2E5EB] text-[#64708A] hover:border-[#C9A84C]" data-filter="Coordination">Coordination</button>
+                        <button class="filter-btn px-4 py-2 rounded-lg text-sm transition-colors bg-white border border-[#E2E5EB] text-[#64708A] hover:border-[#C9A84C]" data-filter="Analysis">Analysis</button>
+                        <button class="filter-btn px-4 py-2 rounded-lg text-sm transition-colors bg-white border border-[#E2E5EB] text-[#64708A] hover:border-[#C9A84C]" data-filter="Technical">Technical</button>
+                    </div>
+
+                    <!-- Search -->
+                    <div class="relative w-full md:w-auto">
+                        <input id="skill-search" type="text" placeholder="Search competencies..." class="bg-white border border-[#E2E5EB] rounded-lg pl-10 pr-4 py-2 text-sm w-full md:w-64 focus:outline-none focus:border-[#C9A84C] focus:ring-1 focus:ring-[#C9A84C]/20">
+                        <i data-lucide="search" class="absolute left-3 top-1/2 -translate-y-1/2 text-[#64708A] w-4 h-4"></i>
+                    </div>
+                </div>
+
+                <!-- Skills Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4" id="skills-grid">
+                    
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Project Coordination" data-category="Coordination">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="clipboard-list" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Project Coordination</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Statistical Analysis" data-category="Analysis">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="bar-chart-3" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Statistical Analysis</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Cross-Functional Leadership" data-category="Coordination">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="users" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Cross-Functional Leadership</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Data-Driven Problem Solving" data-category="Analysis">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="lightbulb" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Data-Driven Problem Solving</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Process Optimization" data-category="Coordination">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="settings" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Process Optimization</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Technical Writing" data-category="Coordination">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="file-text" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Technical Writing</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Database Management" data-category="Technical">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="database" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Database Management</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Python & R Proficiency" data-category="Technical">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="code" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Python &amp; R Proficiency</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="MySQL Operations" data-category="Technical">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="server" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">MySQL Operations</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Collaborative Teamwork" data-category="Coordination">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="users" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Collaborative Teamwork</span>
+                    </div>
+
+                    <div class="skill-card bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center gap-4 hover:border-[#C9A84C] hover:shadow-md transition-all duration-300 cursor-default" data-name="Meticulous Attention to Detail" data-category="Analysis">
+                        <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                            <i data-lucide="eye" class="text-[#C9A84C] w-5 h-5"></i>
+                        </div>
+                        <span class="text-[#0B1120] font-medium">Meticulous Attention to Detail</span>
+                    </div>
+
+                </div>
+
+                <div id="no-skills-msg" class="hidden text-center py-12 text-[#64708A]">
+                    No skills found matching your search criteria.
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. DividerNav -->
+        <div class="bg-white border-y border-[#E2E5EB] py-4">
+            <div class="max-w-7xl mx-auto px-6 flex items-center justify-between">
+                <!-- Left side -->
+                <div class="flex items-center gap-3">
+                    <div class="w-8 h-8 bg-[#0B1120] rounded-md flex items-center justify-center">
+                        <span class="text-white text-xs font-bold">PV</span>
+                    </div>
+                    <span class="text-[#0B1120] font-semibold text-sm hidden sm:inline">
+                        Pathum Vidanapathirana
+                    </span>
+                </div>
+
+                <!-- Center -->
+                <div class="hidden md:flex gap-6">
+                    <a href="#about" class="text-[#64708A] hover:text-[#0B1120] text-sm font-medium transition-colors">About</a>
+                    <a href="#experience" class="text-[#64708A] hover:text-[#0B1120] text-sm font-medium transition-colors">Experience</a>
+                    <a href="#education" class="text-[#64708A] hover:text-[#0B1120] text-sm font-medium transition-colors">Education</a>
+                    <a href="#skills" class="text-[#64708A] hover:text-[#0B1120] text-sm font-medium transition-colors">Skills</a>
+                    <a href="#contact" class="text-[#64708A] hover:text-[#0B1120] text-sm font-medium transition-colors">Contact</a>
+                </div>
+
+                <!-- Right side -->
+                <a href="cv.pdf" download class="flex items-center gap-2 border-2 border-[#C9A84C] text-[#0B1120] px-4 py-2 rounded-lg text-sm font-semibold hover:bg-[#C9A84C]/5 transition-colors">
+                    <i data-lucide="download" class="w-4 h-4"></i>
+                    <span class="hidden sm:inline">Download CV</span>
+                    <span class="sm:hidden">CV</span>
+                </a>
+            </div>
+        </div>
+
+        <!-- 8. Contact -->
+        <section id="contact" class="bg-white py-24">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="lg:flex lg:gap-16">
+                    <!-- Left Column -->
+                    <div class="lg:w-5/12 mb-12 lg:mb-0">
+                        <p class="text-xs font-bold tracking-[0.2em] text-[#C9A84C] uppercase mb-3">
+                            GET IN TOUCH
+                        </p>
+                        <h2 class="text-3xl font-bold text-[#0B1120] leading-tight">
+                            Let's Connect for Opportunities
+                        </h2>
+                        <p class="text-[#64708A] mt-4 leading-relaxed">
+                            I am available for professional opportunities, data analysis collaborations, or project coordination roles. Feel free to contact me directly.
+                        </p>
+
+                        <div class="mt-8 space-y-4">
+                            <!-- Card 1 - Email -->
+                            <div class="bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center justify-between hover:border-[#C9A84C]/40 transition-colors">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                                        <i data-lucide="mail" class="text-[#C9A84C] w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs text-[#64708A] font-medium uppercase tracking-wider">Email</div>
+                                        <div class="text-[#0B1120] font-medium text-sm">pkvidana@gmail.com</div>
+                                    </div>
+                                </div>
+                                <button id="copy-email-btn" class="text-xs font-semibold text-[#C9A84C] border border-[#C9A84C]/30 px-3 py-1.5 rounded-lg hover:bg-[#C9A84C]/5 transition-colors">
+                                    Copy
+                                </button>
+                            </div>
+
+                            <!-- Card 2 - Phone -->
+                            <div class="bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center justify-between hover:border-[#C9A84C]/40 transition-colors">
+                                <div class="flex items-center gap-4">
+                                    <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                                        <i data-lucide="phone" class="text-[#C9A84C] w-5 h-5"></i>
+                                    </div>
+                                    <div>
+                                        <div class="text-xs text-[#64708A] font-medium uppercase tracking-wider">Phone / WhatsApp</div>
+                                        <div class="text-[#0B1120] font-medium text-sm">+94 70 142 0369</div>
+                                    </div>
+                                </div>
+                                <button id="copy-phone-btn" class="text-xs font-semibold text-[#C9A84C] border border-[#C9A84C]/30 px-3 py-1.5 rounded-lg hover:bg-[#C9A84C]/5 transition-colors">
+                                    Copy
+                                </button>
+                            </div>
+
+                            <!-- Card 3 - LinkedIn -->
+                            <div class="bg-white border border-[#E2E5EB] rounded-xl p-5 flex items-center justify-between hover:border-[#C9A84C]/40 transition-colors">
+                                <div class="flex items-center gap-4 min-w-0">
+                                    <div class="w-10 h-10 rounded-lg bg-[#C9A84C]/10 flex items-center justify-center flex-shrink-0">
+                                        <i data-lucide="external-link" class="text-[#C9A84C] w-5 h-5"></i>
+                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="text-xs text-[#64708A] font-medium uppercase tracking-wider">LinkedIn</div>
+                                        <div class="text-[#0B1120] font-medium text-sm truncate max-w-[200px] sm:max-w-none">
+                                            linkedin.com/in/pathum-vidanapathirana
+                                        </div>
+                                    </div>
+                                </div>
+                                <a href="https://linkedin.com/in/pathum-vidanapathirana" target="_blank" rel="noopener noreferrer" class="text-xs font-semibold text-[#C9A84C] border border-[#C9A84C]/30 px-3 py-1.5 rounded-lg hover:bg-[#C9A84C]/5 transition-colors flex items-center gap-1 flex-shrink-0 ml-2">
+                                    Visit <i data-lucide="arrow-right" class="w-3 h-3"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Column (Form) -->
+                    <div class="lg:w-7/12">
+                        <div class="bg-white border border-[#E2E5EB] rounded-2xl p-8 shadow-sm">
+                            <h3 class="text-xl font-bold text-[#0B1120] mb-6">Send Me a Message</h3>
+                            <form class="space-y-4" onsubmit="event.preventDefault();">
+                                <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                                    <div>
+                                        <label class="text-sm font-medium text-[#0B1120] mb-1.5 block">Your Name</label>
+                                        <input type="text" placeholder="Jane Doe" class="w-full border border-[#E2E5EB] rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#C9A84C] focus:ring-1 focus:ring-[#C9A84C]/20 placeholder:text-[#64708A]/60">
+                                    </div>
+                                    <div>
+                                        <label class="text-sm font-medium text-[#0B1120] mb-1.5 block">Email Address</label>
+                                        <input type="email" placeholder="jane@example.com" class="w-full border border-[#E2E5EB] rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#C9A84C] focus:ring-1 focus:ring-[#C9A84C]/20 placeholder:text-[#64708A]/60">
+                                    </div>
+                                </div>
+                                <div>
+                                    <label class="text-sm font-medium text-[#0B1120] mb-1.5 block">Subject</label>
+                                    <input type="text" placeholder="Collaboration Opportunity" class="w-full border border-[#E2E5EB] rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#C9A84C] focus:ring-1 focus:ring-[#C9A84C]/20 placeholder:text-[#64708A]/60">
+                                </div>
+                                <div>
+                                    <label class="text-sm font-medium text-[#0B1120] mb-1.5 block">Message</label>
+                                    <textarea placeholder="Hello Pathum, I would like to discuss..." class="w-full min-h-[140px] border border-[#E2E5EB] rounded-lg px-4 py-3 text-sm focus:outline-none focus:border-[#C9A84C] focus:ring-1 focus:ring-[#C9A84C]/20 placeholder:text-[#64708A]/60 resize-y"></textarea>
+                                </div>
+                                <button type="submit" class="w-full bg-[#0B1120] text-white py-3.5 rounded-lg font-semibold hover:bg-[#0B1120]/90 transition-colors mt-2 flex items-center justify-center gap-2">
+                                    Send Message
+                                    <i data-lucide="send" class="w-4 h-4"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 9. Footer -->
+    <footer class="bg-[#0B1120] text-white py-16">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="lg:flex lg:justify-between lg:items-start">
+                <!-- Left Side -->
+                <div>
+                    <h3 class="text-xl font-bold text-white">Pathum Vidanapathirana</h3>
+                    <p class="text-white/60 text-sm mt-2">
+                        Applied Sciences Graduate | Project Coordinator &amp; Analyst
+                    </p>
+                    <p class="text-white/40 text-xs mt-4">
+                        &copy; 2026 Pathum Vidanapathirana. All rights reserved.
+                    </p>
+                </div>
+
+                <!-- Right Side -->
+                <div class="mt-8 lg:mt-0 lg:text-right">
+                    <div class="flex flex-wrap gap-6 lg:justify-end">
+                        <a href="#about" class="text-white/60 hover:text-[#C9A84C] text-sm transition-colors">About</a>
+                        <a href="#experience" class="text-white/60 hover:text-[#C9A84C] text-sm transition-colors">Experience</a>
+                        <a href="#education" class="text-white/60 hover:text-[#C9A84C] text-sm transition-colors">Education</a>
+                        <a href="#skills" class="text-white/60 hover:text-[#C9A84C] text-sm transition-colors">Skills</a>
+                    </div>
+                    <p class="text-white/30 text-xs mt-4">
+                        Built with HTML5, Tailwind CSS, and Vanilla JS
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
